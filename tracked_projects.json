@@ -660,8 +660,8 @@
         "created": "2026-09-28T09:09:14.000Z"
     },
     "1395436069": {
-        "title": "Aperial 79 Times Table (V3.2)",
-        "modified": "2026-11-29T13:51:29.000Z",
+        "title": "Aperial 79 Times Table (V3.3)",
+        "modified": "2026-11-29T13:53:57.000Z",
         "created": "2026-10-25T00:12:49.000Z"
     },
     "1394382737": {
@@ -6558,5 +6558,10 @@
         "title": "parent destroyer IMPOSSIBLE MODE",
         "modified": "2026-11-26T20:50:31.000Z",
         "created": "2026-11-26T19:14:11.000Z"
+    },
+    "1261935831": {
+        "title": "Stairs are Lava (MOBILE FRIENDLY)",
+        "modified": "2026-11-14T00:24:31.000Z",
+        "created": "2026-01-06T03:35:02.000Z"
     }
 }
