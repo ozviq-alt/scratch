@@ -205,8 +205,8 @@
         "created": "2026-11-11T08:15:51.000Z"
     },
     "1398212720": {
-        "title": "Aperial Magnitudes of 2 Remastered (V1.7)",
-        "modified": "2026-12-09T21:17:46.000Z",
+        "title": "Aperial Magnitudes of 2 Remastered (V1.75)",
+        "modified": "2026-12-10T18:07:26.000Z",
         "created": "2026-11-01T21:09:07.000Z"
     },
     "1437991343": {
@@ -6475,8 +6475,8 @@
         "created": "2026-11-29T08:56:17.000Z"
     },
     "1389156689": {
-        "title": "(up to 4326) aperial names. so many of them...",
-        "modified": "2026-12-06T13:34:54.000Z",
+        "title": "(up to 12000) aperial names. so many of them...",
+        "modified": "2026-12-10T16:49:53.000Z",
         "created": "2026-10-07T15:26:15.000Z"
     },
     "1445674133": {
@@ -7288,5 +7288,15 @@
         "title": "basaperial, 90 (70%)",
         "modified": "2026-12-10T16:22:24.000Z",
         "created": "2026-12-10T13:04:36.000Z"
+    },
+    "1449660072": {
+        "title": "bas10080, 1b",
+        "modified": "2026-12-10T18:17:47.000Z",
+        "created": "2026-12-09T17:55:19.000Z"
+    },
+    "1449641556": {
+        "title": "bas10080, 1a",
+        "modified": "2026-12-09T17:23:29.000Z",
+        "created": "2026-12-09T17:07:04.000Z"
     }
 }
