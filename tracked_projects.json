@@ -106,7 +106,7 @@
     },
     "1438117161": {
         "title": "bas243, Part 10 (OLD)",
-        "modified": "2026-11-14T20:44:28.000Z",
+        "modified": "2026-12-12T14:32:33.000Z",
         "created": "2026-11-09T19:26:08.000Z"
     },
     "1436875955": {
@@ -206,7 +206,7 @@
     },
     "1398212720": {
         "title": "Aperial Magnitudes of 2 Remastered (V1.75)",
-        "modified": "2026-12-10T18:07:26.000Z",
+        "modified": "2026-12-12T11:25:25.000Z",
         "created": "2026-11-01T21:09:07.000Z"
     },
     "1437991343": {
@@ -1800,8 +1800,8 @@
         "created": "2026-09-19T23:00:06.000Z"
     },
     "1380589559": {
-        "title": "Aperial 41 (Blume) Times Table (v1.6)",
-        "modified": "2026-11-14T13:55:18.000Z",
+        "title": "Aperial 41 (Blume) Times Table (v1.7)",
+        "modified": "2026-12-12T14:01:55.000Z",
         "created": "2026-09-12T23:34:02.000Z"
     },
     "1387648571": {
@@ -1860,8 +1860,8 @@
         "created": "2026-10-03T17:54:51.000Z"
     },
     "1383884685": {
-        "title": "The Argamlings Project (WIP) (ARGAM)",
-        "modified": "2026-11-29T09:00:15.000Z",
+        "title": "The Argamlings Project (V13) (ARGAM)",
+        "modified": "2026-12-12T13:35:46.000Z",
         "created": "2026-09-22T18:33:56.000Z"
     },
     "1387641864": {
@@ -2106,7 +2106,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-12T01:31:57.000Z",
+        "modified": "2026-12-12T07:07:16.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -4501,7 +4501,7 @@
     },
     "1328758867": {
         "title": "Aperial Digits Quiz! (for those who don\u2019t know Aperial well)",
-        "modified": "2026-12-06T20:59:54.000Z",
+        "modified": "2026-12-12T05:01:17.000Z",
         "created": "2026-06-05T04:07:23.000Z"
     },
     "1367227125": {
@@ -4535,8 +4535,8 @@
         "created": "2026-08-09T22:01:33.000Z"
     },
     "1333316827": {
-        "title": "Aperial 47 times table (V2.1 beta)",
-        "modified": "2026-12-09T05:08:58.000Z",
+        "title": "Aperial 47 Times Table (v2.2 beta)",
+        "modified": "2026-12-12T07:39:04.000Z",
         "created": "2026-06-19T09:17:35.000Z"
     },
     "1367597310": {
@@ -5736,7 +5736,7 @@
     },
     "1399137976": {
         "title": "Infinite Aperial Table [WIP]",
-        "modified": "2026-12-10T04:16:12.000Z",
+        "modified": "2026-12-12T04:21:15.000Z",
         "created": "2026-11-04T01:56:26.000Z"
     },
     "1397948702": {
@@ -5980,8 +5980,8 @@
         "created": "2026-11-13T15:41:50.000Z"
     },
     "1442710613": {
-        "title": "Aperial 503 (Maja) Times Table [V1] (503-2012)",
-        "modified": "2026-11-20T11:37:08.000Z",
+        "title": "Aperial 503 (Maja) Times Table [V1.1] (503-9054)",
+        "modified": "2026-12-12T14:30:05.000Z",
         "created": "2026-11-20T11:31:01.000Z"
     },
     "1439942268": {
@@ -7256,7 +7256,7 @@
     },
     "1448237401": {
         "title": "basaperial, 97",
-        "modified": "2026-12-07T14:21:15.000Z",
+        "modified": "2026-12-12T04:52:52.000Z",
         "created": "2026-12-05T14:50:04.000Z"
     },
     "1449851847": {
@@ -7343,5 +7343,10 @@
         "title": "[503] for anyone to use.",
         "modified": "2026-12-11T23:57:37.000Z",
         "created": "2026-12-11T22:09:05.000Z"
+    },
+    "1450607984": {
+        "title": "Basaperial, 1 (Oldest prototype)",
+        "modified": "2026-12-12T02:21:43.000Z",
+        "created": "2026-12-12T02:15:16.000Z"
     }
 }
