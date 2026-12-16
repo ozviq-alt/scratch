@@ -3355,8 +3355,8 @@
         "created": "2026-08-16T14:46:07.000Z"
     },
     "1378536733": {
-        "title": "Aperial symbols for copy pasting v6.0",
-        "modified": "2026-12-13T13:25:55.000Z",
+        "title": "Aperial symbols for copy pasting v7.0",
+        "modified": "2026-12-16T16:47:59.000Z",
         "created": "2026-09-06T13:37:07.000Z"
     },
     "1378537541": {
@@ -5506,7 +5506,7 @@
     },
     "1318748903": {
         "title": "Fan-Perial Extension",
-        "modified": "2026-12-16T16:05:22.000Z",
+        "modified": "2026-12-16T16:19:31.000Z",
         "created": "2026-05-11T16:51:45.000Z"
     },
     "1335014920": {
@@ -5715,8 +5715,8 @@
         "created": "2026-11-12T15:22:31.000Z"
     },
     "1439418258": {
-        "title": "Mite Times Table - v2",
-        "modified": "2026-11-20T11:13:01.000Z",
+        "title": "Mite Times Table - v3",
+        "modified": "2026-12-16T16:50:01.000Z",
         "created": "2026-11-12T14:12:14.000Z"
     },
     "1440232748": {
@@ -7635,8 +7635,8 @@
         "created": "2026-12-16T12:32:00.000Z"
     },
     "1451978423": {
-        "title": "Aperial 223 Times Table (V1)",
-        "modified": "2026-12-16T16:00:04.000Z",
+        "title": "Aperial 223 Times Table (V1.5)",
+        "modified": "2026-12-16T16:17:51.000Z",
         "created": "2026-12-16T11:51:43.000Z"
     },
     "1451638478": {
@@ -7653,5 +7653,10 @@
         "title": "[9907]",
         "modified": "2026-12-15T19:35:15.000Z",
         "created": "2026-12-15T19:18:38.000Z"
+    },
+    "1452008485": {
+        "title": "basaperial, 98",
+        "modified": "2026-12-16T16:40:35.000Z",
+        "created": "2026-12-16T13:24:11.000Z"
     }
 }
