@@ -1726,7 +1726,7 @@
     },
     "1388438922": {
         "title": "Official Aperial Numberlings",
-        "modified": "2026-12-15T00:47:37.000Z",
+        "modified": "2026-12-17T00:54:37.000Z",
         "created": "2026-10-05T23:22:00.000Z"
     },
     "1388429074": {
@@ -5786,7 +5786,7 @@
     },
     "1439883399": {
         "title": "Aperial 3 Times Table Part 9 (V1.25) ",
-        "modified": "2026-12-03T00:56:04.000Z",
+        "modified": "2026-12-17T01:01:48.000Z",
         "created": "2026-11-13T14:32:46.000Z"
     },
     "1400204688": {
@@ -7646,7 +7646,7 @@
     },
     "1451826131": {
         "title": "Aperialblocks band 101 to 110 sounds",
-        "modified": "2026-12-16T23:59:54.000Z",
+        "modified": "2026-12-17T00:07:17.000Z",
         "created": "2026-12-16T01:14:14.000Z"
     },
     "1451750335": {
@@ -7688,5 +7688,10 @@
         "title": "Infinite Aperial Table [WIP] but in base 78 colors",
         "modified": "2026-12-13T04:27:27.000Z",
         "created": "2026-12-13T04:11:21.000Z"
+    },
+    "1452169058": {
+        "title": "aperialblock primes and semiprimes for santi37210 and the68bases",
+        "modified": "2026-12-16T23:59:07.000Z",
+        "created": "2026-12-16T21:29:45.000Z"
     }
 }
