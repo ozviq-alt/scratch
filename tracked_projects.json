@@ -2096,7 +2096,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-21T04:03:17.000Z",
+        "modified": "2026-12-21T05:03:35.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -2340,8 +2340,8 @@
         "created": "2026-08-14T23:48:27.000Z"
     },
     "1383016811": {
-        "title": "Project Aperials [v3.2.1]",
-        "modified": "2026-12-19T05:46:31.000Z",
+        "title": "Project Aperials [v4-Beta]",
+        "modified": "2026-12-21T04:30:29.000Z",
         "created": "2026-09-20T06:23:28.000Z"
     },
     "1383124162": {
@@ -7758,5 +7758,10 @@
         "title": "basaperial, 127 (sounds only)",
         "modified": "2026-12-20T19:40:37.000Z",
         "created": "2026-08-02T21:09:01.000Z"
+    },
+    "1453101985": {
+        "title": "Base 1000 Digits [WIP]",
+        "modified": "2026-12-21T04:32:37.000Z",
+        "created": "2026-12-20T00:42:47.000Z"
     }
 }
