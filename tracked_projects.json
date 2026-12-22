@@ -206,7 +206,7 @@
     },
     "1398212720": {
         "title": "Aperial Magnitudes of 2 Remastered (V1.8)",
-        "modified": "2026-12-21T01:45:53.000Z",
+        "modified": "2026-12-22T01:19:32.000Z",
         "created": "2026-11-01T21:09:07.000Z"
     },
     "1437991343": {
@@ -2096,7 +2096,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-22T01:01:37.000Z",
+        "modified": "2026-12-22T01:47:07.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -5081,7 +5081,7 @@
     },
     "1351328279": {
         "title": "official aperial numbers but numberlings",
-        "modified": "2026-12-05T23:18:51.000Z",
+        "modified": "2026-12-22T01:41:49.000Z",
         "created": "2026-07-04T21:06:13.000Z"
     },
     "1328722645": {
@@ -7671,7 +7671,7 @@
     },
     "1452849027": {
         "title": "Aperial Gifts",
-        "modified": "2026-12-20T17:03:21.000Z",
+        "modified": "2026-12-22T01:22:24.000Z",
         "created": "2026-12-18T19:39:13.000Z"
     },
     "1451392283": {
@@ -7814,16 +7814,6 @@
         "modified": "2026-09-01T00:11:20.000Z",
         "created": "2026-09-01T00:09:26.000Z"
     },
-    "990003073": {
-        "title": "201st Decade Band Remastered",
-        "modified": "2025-05-09T17:19:56.000Z",
-        "created": "2024-03-26T13:58:21.000Z"
-    },
-    "1452828476": {
-        "title": "8128",
-        "modified": "2026-12-18T19:39:25.000Z",
-        "created": "2026-12-18T18:13:23.000Z"
-    },
     "1445183967": {
         "title": "basaperial, 21 minor",
         "modified": "2026-11-29T19:45:53.000Z",
@@ -7848,5 +7838,10 @@
         "title": "basaperial, 1 with the right key",
         "modified": "2026-12-21T23:06:56.000Z",
         "created": "2026-12-21T21:58:42.000Z"
+    },
+    "1453551987": {
+        "title": "bas5aperial (aperial variant i made)",
+        "modified": "2026-12-22T01:12:25.000Z",
+        "created": "2026-12-22T00:22:50.000Z"
     }
 }
