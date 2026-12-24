@@ -7241,7 +7241,7 @@
     },
     "1449631341": {
         "title": "basaperial, 41 (W.I.P)",
-        "modified": "2026-12-19T14:30:52.000Z",
+        "modified": "2026-12-24T13:28:48.000Z",
         "created": "2026-12-09T16:40:58.000Z"
     },
     "1449292822": {
@@ -7501,7 +7501,7 @@
     },
     "1452310194": {
         "title": "basaperial, 88",
-        "modified": "2026-12-17T14:00:00.000Z",
+        "modified": "2026-12-24T13:49:19.000Z",
         "created": "2026-12-17T08:50:14.000Z"
     },
     "1452363310": {
@@ -7691,7 +7691,7 @@
     },
     "1453101985": {
         "title": "Base 1000 Digits [WIP]",
-        "modified": "2026-12-24T04:06:14.000Z",
+        "modified": "2026-12-24T13:51:48.000Z",
         "created": "2026-12-20T00:42:47.000Z"
     },
     "1453422024": {
@@ -8088,5 +8088,50 @@
         "title": "RBXB 16-18 (XVI-XVIII) production",
         "modified": "2026-12-24T10:39:52.000Z",
         "created": "2026-12-23T23:07:29.000Z"
+    },
+    "1453511780": {
+        "title": "basaperial, 102",
+        "modified": "2026-12-23T01:07:30.000Z",
+        "created": "2026-12-21T19:35:16.000Z"
+    },
+    "1452744250": {
+        "title": "basaperial, 1 but it has more characters (V2)",
+        "modified": "2026-12-20T16:50:06.000Z",
+        "created": "2026-12-18T13:11:46.000Z"
+    },
+    "1454098629": {
+        "title": "basaperial, -22",
+        "modified": "2026-12-24T12:28:52.000Z",
+        "created": "2026-12-24T12:18:20.000Z"
+    },
+    "1452798204": {
+        "title": "basaperial, -21",
+        "modified": "2026-12-18T16:28:49.000Z",
+        "created": "2026-12-18T16:17:08.000Z"
+    },
+    "1442988315": {
+        "title": "basaperial, 18-20 but it's reversed",
+        "modified": "2026-11-22T00:40:36.000Z",
+        "created": "2026-11-22T00:32:34.000Z"
+    },
+    "1394344546": {
+        "title": "basaperial, 16-17.5 but reversed",
+        "modified": "2026-10-22T00:21:46.000Z",
+        "created": "2026-10-22T00:12:35.000Z"
+    },
+    "1394341226": {
+        "title": "basaperial, 12.6-15 but reversed",
+        "modified": "2026-10-22T00:22:29.000Z",
+        "created": "2026-10-21T23:57:13.000Z"
+    },
+    "1381035499": {
+        "title": "basaperial 11-12.5 but reversed",
+        "modified": "2026-09-14T23:41:21.000Z",
+        "created": "2026-09-14T15:23:33.000Z"
+    },
+    "1381559420": {
+        "title": "primes greater than 127 but reversed part 1",
+        "modified": "2026-11-22T00:27:41.000Z",
+        "created": "2026-09-16T00:24:10.000Z"
     }
 }
