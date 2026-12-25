@@ -1336,7 +1336,7 @@
     },
     "1391295499": {
         "title": "my aperial numerals (0 to 3014) (MOVED)",
-        "modified": "2026-12-25T15:54:07.000Z",
+        "modified": "2026-12-25T17:03:41.000Z",
         "created": "2026-10-13T22:15:04.000Z"
     },
     "1383983907": {
@@ -2086,7 +2086,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-25T05:41:06.000Z",
+        "modified": "2026-12-25T16:38:48.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -8135,8 +8135,8 @@
         "created": "2026-12-24T17:53:01.000Z"
     },
     "1454143993": {
-        "title": "basaperial, 22.1-24 but it's reversed",
-        "modified": "2026-12-24T18:30:41.000Z",
+        "title": "basaperial, 23-24 but it's reversed",
+        "modified": "2026-12-25T16:14:23.000Z",
         "created": "2026-12-24T18:02:47.000Z"
     },
     "1454010840": {
@@ -8248,5 +8248,15 @@
         "title": "bas384, 2 - the collab",
         "modified": "2026-12-25T13:51:23.000Z",
         "created": "2026-12-25T10:02:48.000Z"
+    },
+    "1454276937": {
+        "title": "basaperial, -25",
+        "modified": "2026-12-25T16:53:09.000Z",
+        "created": "2026-12-25T16:19:49.000Z"
+    },
+    "1454275295": {
+        "title": "Cadundmett (sprite only)",
+        "modified": "2026-12-25T16:16:50.000Z",
+        "created": "2026-12-25T16:03:23.000Z"
     }
 }
