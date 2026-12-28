@@ -7691,7 +7691,7 @@
     },
     "1453101985": {
         "title": "Base 1000 Digits [WIP]",
-        "modified": "2026-12-28T21:57:28.000Z",
+        "modified": "2026-12-28T22:53:34.000Z",
         "created": "2026-12-20T00:42:47.000Z"
     },
     "1453422024": {
@@ -8084,16 +8084,6 @@
         "modified": "2026-12-20T16:50:06.000Z",
         "created": "2026-12-18T13:11:46.000Z"
     },
-    "1454098629": {
-        "title": "basaperial, -22",
-        "modified": "2026-12-24T12:28:52.000Z",
-        "created": "2026-12-24T12:18:20.000Z"
-    },
-    "1452798204": {
-        "title": "basaperial, -21",
-        "modified": "2026-12-18T16:28:49.000Z",
-        "created": "2026-12-18T16:17:08.000Z"
-    },
     "1442988315": {
         "title": "basaperial, 18-20 but it's reversed",
         "modified": "2026-11-22T00:40:36.000Z",
@@ -8128,11 +8118,6 @@
         "title": "Diparthe Band!",
         "modified": "2026-12-24T18:32:17.000Z",
         "created": "2026-12-24T17:53:01.000Z"
-    },
-    "1454143993": {
-        "title": "basaperial, 23-24 but it's reversed",
-        "modified": "2026-12-25T16:14:23.000Z",
-        "created": "2026-12-24T18:02:47.000Z"
     },
     "1454010840": {
         "title": "Aperial Rhombuses Band EXTENDED",
@@ -8503,5 +8488,30 @@
         "title": "Infinite Daniary Table [WIP]",
         "modified": "2026-12-28T04:57:45.000Z",
         "created": "2026-12-28T02:41:47.000Z"
+    },
+    "1454773843": {
+        "title": "basaperial, 54 my take",
+        "modified": "2026-12-28T22:47:01.000Z",
+        "created": "2026-12-28T22:26:18.000Z"
+    },
+    "1454732129": {
+        "title": "basaperial, 53",
+        "modified": "2026-12-28T22:22:53.000Z",
+        "created": "2026-12-28T16:29:48.000Z"
+    },
+    "1454591628": {
+        "title": "Aperial Better Forms - Part 4",
+        "modified": "2026-12-27T22:12:51.000Z",
+        "created": "2026-12-27T20:52:37.000Z"
+    },
+    "1454757452": {
+        "title": "basaperial, 22.6-24 but it's reversed",
+        "modified": "2026-12-28T19:56:14.000Z",
+        "created": "2026-12-28T19:53:54.000Z"
+    },
+    "1454756651": {
+        "title": "basaperial, 21-22.5 but reversed",
+        "modified": "2026-12-28T19:53:45.000Z",
+        "created": "2026-12-28T19:46:52.000Z"
     }
 }
