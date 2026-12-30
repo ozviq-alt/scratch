@@ -876,7 +876,7 @@
     },
     "1386745422": {
         "title": "Aperial 73 Times Table [v2!]",
-        "modified": "2026-12-30T11:21:37.000Z",
+        "modified": "2026-12-30T16:39:09.000Z",
         "created": "2026-09-30T19:19:34.000Z"
     },
     "1394808442": {
@@ -2081,7 +2081,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-30T05:06:40.000Z",
+        "modified": "2026-12-30T17:03:58.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -8643,5 +8643,10 @@
         "title": "basaperial, 21-22.5 but reversed and fixed",
         "modified": "2026-12-30T12:51:15.000Z",
         "created": "2026-12-30T12:50:51.000Z"
+    },
+    "1455070174": {
+        "title": "Infinite Aperial Table but no pa' system",
+        "modified": "2026-12-30T16:23:59.000Z",
+        "created": "2026-12-30T16:04:26.000Z"
     }
 }
