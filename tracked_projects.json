@@ -1736,7 +1736,7 @@
     },
     "1376040530": {
         "title": "Official daniary numerals",
-        "modified": "2027-01-01T03:50:32.000Z",
+        "modified": "2027-01-01T04:57:57.000Z",
         "created": "2026-08-28T20:10:53.000Z"
     },
     "1387590076": {
@@ -4500,8 +4500,8 @@
         "created": "2026-08-09T22:01:33.000Z"
     },
     "1333316827": {
-        "title": "Aperial 47 Times Table (v2.2 beta)",
-        "modified": "2026-12-26T08:49:34.000Z",
+        "title": "Aperial 47 Times Table (V2.3)",
+        "modified": "2027-01-01T04:48:18.000Z",
         "created": "2026-06-19T09:17:35.000Z"
     },
     "1367597310": {
@@ -5481,7 +5481,7 @@
     },
     "1329418048": {
         "title": "AperialBlock Typewriter",
-        "modified": "2027-01-01T03:33:14.000Z",
+        "modified": "2027-01-01T04:48:56.000Z",
         "created": "2026-06-07T18:51:25.000Z"
     },
     "1333981260": {
@@ -8748,5 +8748,10 @@
         "title": "Aperial so many factors above 1000 (Part 1, V1)",
         "modified": "2027-01-01T02:59:47.000Z",
         "created": "2026-12-23T15:38:32.000Z"
+    },
+    "1455297073": {
+        "title": "Basaperial, randomized",
+        "modified": "2027-01-01T04:44:37.000Z",
+        "created": "2027-01-01T00:52:34.000Z"
     }
 }
