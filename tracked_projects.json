@@ -205,8 +205,8 @@
         "created": "2026-11-11T08:15:51.000Z"
     },
     "1398212720": {
-        "title": "Aperial Magnitudes of 2 Remastered (V1.9)",
-        "modified": "2027-01-02T00:03:26.000Z",
+        "title": "Aperial Magnitudes of 2 Remastered (V2.0)",
+        "modified": "2027-01-02T00:05:26.000Z",
         "created": "2026-11-01T21:09:07.000Z"
     },
     "1437991343": {
@@ -2081,7 +2081,7 @@
     },
     "1267399591": {
         "title": "Official Aperial Colors",
-        "modified": "2026-12-31T20:36:48.000Z",
+        "modified": "2027-01-02T00:55:32.000Z",
         "created": "2026-01-17T21:14:19.000Z"
     },
     "1385498764": {
@@ -7761,7 +7761,7 @@
     },
     "1453551987": {
         "title": "bas5aperial (aperial variant i made)",
-        "modified": "2027-01-01T23:54:17.000Z",
+        "modified": "2027-01-02T00:11:47.000Z",
         "created": "2026-12-22T00:22:50.000Z"
     },
     "1453568016": {
@@ -8818,5 +8818,15 @@
         "title": "Submisson",
         "modified": "2026-12-31T16:43:54.000Z",
         "created": "2026-12-31T15:32:16.000Z"
+    },
+    "1455389475": {
+        "title": "what?",
+        "modified": "2027-01-02T00:59:07.000Z",
+        "created": "2027-01-01T17:03:09.000Z"
+    },
+    "1455429191": {
+        "title": "Argamblocks Sprite pack(WIP)",
+        "modified": "2027-01-02T00:44:00.000Z",
+        "created": "2027-01-01T23:04:36.000Z"
     }
 }
